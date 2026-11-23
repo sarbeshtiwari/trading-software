@@ -83,6 +83,12 @@ The API refuses to report itself healthy until every critical component passes.
 sizing, the daily loss limit and the drawdown limit are all expressed against it,
 so the system fails its `risk_config` health check rather than invent a number.
 
+## Tech stack
+
+Python 3.10+ · FastAPI + Uvicorn · Pydantic v2 · SQLAlchemy 2 (async) + Alembic + asyncpg · TimescaleDB (PostgreSQL 16) · Redis 7 · APScheduler · httpx · Groww Trade API SDK (optional groww extra) · Anthropic SDK for the Claude advisory layer (optional llm extra) · Docker Compose · pytest, Hypothesis, ruff, mypy, pip-audit
+
+How a decision flows from analysis through the advisory layer and the risk engine is documented in docs/DECISION_PIPELINE.md; the Claude advisory boundary is in docs/CLAUDE_ADVISORY.md.
+
 ## Layout
 
 ```
