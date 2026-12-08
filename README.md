@@ -8,7 +8,7 @@ output is always subordinate to a deterministic risk engine.
 > Technical indicators, Greeks and option-chain analytics are tested. The full
 > trading pipeline is not implemented yet. See [`IMPLEMENTATION_STATUS.md`](IMPLEMENTATION_STATUS.md)
 > for exactly what is built, and [`PROJECT_REQUIREMENTS.md`](PROJECT_REQUIREMENTS.md)
-> for the 533 requirements this project is contracted to deliver.
+> for the 533 requirements I specified for it.
 
 ## What this is
 

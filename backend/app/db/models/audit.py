@@ -1,6 +1,6 @@
 """Append-only audit trail — DB-012, AUDIT-001, AUDIT-006, AUDIT-007.
 
-Every field named in contract §13 has a home here. The table is append-only:
+Every field named in spec §13 has a home here. The table is append-only:
 the initial migration installs triggers that reject UPDATE and DELETE, so
 tampering fails at the database rather than relying on application discipline.
 
@@ -51,7 +51,7 @@ class AuditEvent(Base):
         _enum(Severity, "severity"), nullable=False, default=Severity.INFO
     )
 
-    # --- Contract §13 fields ----------------------------------------------
+    # --- Spec §13 fields ----------------------------------------------
     market_state: Mapped[Optional[dict[str, Any]]] = mapped_column(JSONColumn, nullable=True)
     data_used: Mapped[Optional[dict[str, Any]]] = mapped_column(JSONColumn, nullable=True)
     news_used: Mapped[Optional[list[Any]]] = mapped_column(JSONColumn, nullable=True)

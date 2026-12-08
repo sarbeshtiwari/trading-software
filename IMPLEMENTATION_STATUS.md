@@ -4,7 +4,7 @@
 **Last updated:** 2026-10-03
 **Trading mode of record:** `PAPER` (no other mode can be reached — LIVE has no arming path yet)
 
-> This file always reflects the REAL state of the project (execution contract §4).
+> This file always reflects the REAL state of the project (project specification §4).
 > Nothing is marked complete unless it genuinely exists and runs.
 
 ---

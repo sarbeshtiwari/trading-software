@@ -1,13 +1,13 @@
 # REQUIREMENTS_AUDIT.md
 
 **Audit of:** `PROJECT_REQUIREMENTS.md` v0.1 (533 requirements, 51 areas)
-**Audited against:** the execution contract (§1–§18) and the owner's category list
+**Audited against:** the project specification (§1–§18) and the category list
 **Date:** 2026-09-17
 **Purpose:** identify what is missing, ambiguous, conflicting, externally blocked, legally constrained, or unsafe to automate — *before* implementation starts.
 
 ---
 
-## 1. Coverage check against the owner's category list
+## 1. Coverage check against the category list
 
 ### Implementation audit addendum (2026-09-20)
 
@@ -19,9 +19,9 @@ was not verified. AUTH-007/SEC-002/SEC-005 now have real API/session tests; conn
 React views and authenticated risk controls are partial delivery of the broader
 application contract. Full PAPER lifecycle, live Groww and M1/M2 remain unverified.
 
-Every category named by the owner maps to at least one requirement area. No category is unaddressed.
+Every category in the specification maps to at least one requirement area. No category is unaddressed.
 
-| Owner's category | Covered by | Count |
+| Category | Covered by | Count |
 |---|---|---|
 | Application architecture | `ARCH` | 16 |
 | Frontend/dashboard | `FE` | 21 |
@@ -70,9 +70,9 @@ Every category named by the owner maps to at least one requirement area. No cate
 | Testing | `TEST` | 26 |
 | Deployment | `DEPLOY` | 10 |
 | Documentation | `DOC` | 15 |
-| *(contract §1 also lists)* Logging | `LOG` | 5 |
-| *(contract §13)* Audit everything | `AUDIT` | 7 |
-| *(contract §14, owner's LLM brief)* LLM provider layer | `LLM` | 13 |
+| *(spec §1 also lists)* Logging | `LOG` | 5 |
+| *(spec §13)* Audit everything | `AUDIT` | 7 |
+| *(spec §14, LLM brief)* LLM provider layer | `LLM` | 13 |
 
 **Result: 0 uncovered categories.**
 
@@ -110,14 +110,14 @@ I have written a **recommended default** for each so implementation is never blo
 | A2 | **Risk appetite numbers** are unspecified (per-trade risk, daily loss, max drawdown, max exposure) | These are the core of the risk engine | Per-trade 0.5% of capital, daily loss 2%, max drawdown 10% (disarm), gross exposure 3× capital, max 5 concurrent positions — all configurable |
 | A3 | **Instrument scope** — cash equity, index futures, stock futures, index options, stock options? | Drives margin, Greeks, expiry handling and universe size | Phase 1: NIFTY/BANKNIFTY index futures + index options (defined-risk only) + NIFTY-50 cash equity. Stock F&O later |
 | A4 | **Holding horizon** — intraday only, or overnight/positional? | Overnight adds gap risk, different products (NRML/CNC), different margins | Intraday-first (`MIS`), with positional support built but disabled by default |
-| A5 | **Which strategies** — none were specified | Contract §15 requires each strategy to be individually justified and validated | The three reference strategies in `STRAT-005`, pending your approval or replacement |
+| A5 | **Which strategies** — none were specified | Spec §15 requires each strategy to be individually justified and validated | The three reference strategies in `STRAT-005`, pending your approval or replacement |
 | A6 | **News sources** — none named | Several good Indian sources are paid; free RSS is lower quality and slower | Start with exchange filings (Tier 1) + free RSS from established financial media; paid vendor pluggable later |
 | A7 | **Fundamental data source** — Groww's API does not provide fundamentals | `FUND-*` cannot function without a vendor | Interface built; a manual CSV/JSON loader ships as the default source until you choose a vendor |
 | A8 | **Notification channels** | Needs your bot token / SMTP credentials | Telegram primary, SMTP secondary; both disabled until configured |
 | A9 | **Where it runs** — workstation or 24/7 VPS? | A laptop that sleeps cannot manage an open position | Docker Compose targeting a small always-on VPS; workstation supported for PAPER |
 | A10 | **Is `LLM` required for trading, or advisory only?** | Determines whether an Anthropic outage stops trading | Advisory by default: deterministic strategies trade without it; LLM-dependent strategies stand down (`STRAT-009`) |
 | A11 | **Naked short options** | Unbounded risk | Disabled by default, explicit flag + hard cap to enable (`OPT-006`) |
-| A12 | **News service criticality** — the contract §10 health list includes the news service, but §11 implies graceful degradation | Determines whether a news outage disables all trading | Non-critical by default: news outage degrades, does not disable. **Please confirm** — this is the one place where I have deliberately softened a §10 item |
+| A12 | **News service criticality** — the spec §10 health list includes the news service, but §11 implies graceful degradation | Determines whether a news outage disables all trading | Non-critical by default: news outage degrades, does not disable. **Please confirm** — this is the one place where I have deliberately softened a §10 item |
 | A13 | **AI memory scope and retention** | Unbounded memory becomes noise; bounded memory needs a policy | Memory limited to this system's own journal, retained indefinitely, retrieved by structured similarity only |
 | A14 | **Monthly report delivery** | Format and destination unspecified | HTML + PDF archived locally, link pushed to the notification channel |
 | A15 | **Multiple strategies on the same instrument** | Position netting vs independent tracking | Netted at broker level, tracked per strategy internally, with arbitration (`STRAT-008`) |
@@ -247,7 +247,7 @@ Each of these is deliberately left as a human action. This is a design position,
 | S9 | **Averaging down / martingale sizing** | Not implemented at all. No requirement supports adding to a losing position beyond a strategy's pre-declared, risk-approved scale-in plan | by omission — flagged here so the absence is intentional and visible |
 | S10 | **Resuming after an unknown order state** | Must be resolved before further orders, or duplicates follow | `EXEC-008`, `REC-002` |
 | S11 | **Clearing the kill switch** | Requires a human to have understood why it fired | `EMG-007` |
-| S12 | **Choosing which strategies exist** | Contract §15 — every strategy needs a stated hypothesis and evidence | `STRAT-013` |
+| S12 | **Choosing which strategies exist** | Spec §15 — every strategy needs a stated hypothesis and evidence | `STRAT-013` |
 
 ---
 

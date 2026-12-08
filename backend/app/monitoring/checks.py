@@ -1,6 +1,6 @@
 """Concrete health checks available at P0.
 
-The contract §10 list has thirteen entries. The ones implemented here are those
+The spec §10 list has thirteen entries. The ones implemented here are those
 whose subjects exist at this phase: database, Redis, system clock, risk
 configuration, mode coherence and trading state. Market data, Groww
 authentication, account/margin/positions, instruments, news, order service and
@@ -251,7 +251,7 @@ def register_core_checks(
 
 
 def _expected_startup_checks() -> tuple[str, ...]:
-    """The contract §10 list, in order. Used by the coverage report."""
+    """The spec §10 list, in order. Used by the coverage report."""
     return (
         "database",
         "redis",

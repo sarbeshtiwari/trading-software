@@ -1,7 +1,7 @@
 """Proposals, risk decisions and sizing records — DB-010, DB-011, SIZE-008.
 
 These three tables answer the two questions the system must always be able to
-answer (contract §13):
+answer (spec §13):
 
 * *Why did you take this trade?* — proposal → risk decision (APPROVED) → orders.
 * *Why did you NOT take this trade?* — proposal or considered candidate → risk

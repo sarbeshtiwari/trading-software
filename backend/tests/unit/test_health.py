@@ -1,7 +1,7 @@
 """Health-check framework and the trading gate.
 
 Covers MON-001, MON-004, and the honest-coverage reporting that keeps the
-contract §10 checklist visible while the system is still being built.
+spec §10 checklist visible while the system is still being built.
 """
 
 from __future__ import annotations

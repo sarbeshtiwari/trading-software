@@ -737,7 +737,7 @@ def test_snapshot_requires_bars() -> None:
 
 
 def test_no_orphan_indicators() -> None:
-    """Every registered indicator must have a consumer (contract §15).
+    """Every registered indicator must have a consumer (spec §15).
 
     Indicators that nothing uses are complexity with no justification. The
     consumers here are the snapshot builder and the analysis modules that compose

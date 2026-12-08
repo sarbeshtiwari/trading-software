@@ -1,7 +1,7 @@
 """Startup health sequence — MON-002, MON-004, DEPLOY-004.
 
 Runs every registered check, updates the trading gate from the result, and
-reports **coverage against the contract §10 list** so that a check which does not
+reports **coverage against the spec §10 list** so that a check which does not
 yet exist is visible as missing rather than quietly absent.
 
 That coverage report is the honest answer to "are all thirteen startup checks
@@ -41,7 +41,7 @@ class StartupResult:
 
 
 def startup_check_coverage() -> tuple[tuple[str, ...], tuple[str, ...]]:
-    """Return ``(present, missing)`` against the contract §10 list."""
+    """Return ``(present, missing)`` against the spec §10 list."""
     registered = set(get_health_registry().names)
     expected = _expected_startup_checks()
     present = tuple(name for name in expected if name in registered)

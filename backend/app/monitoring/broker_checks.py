@@ -1,6 +1,6 @@
 """Broker and market-data health checks — MON-002, AUTH-004, AUTH-006.
 
-These cover the contract §10 entries whose subjects exist after P1: Groww
+These cover the spec §10 entries whose subjects exist after P1: Groww
 authentication, account, margin, positions, instruments, market data and market
 status.
 
