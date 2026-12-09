@@ -8,9 +8,11 @@ requires-python = ">=3.10"
 dependencies = [
     "fastapi>=0.115,<1",
     "uvicorn[standard]>=0.30,<1",
-    "pydantic>=2.7,<3",
+    # 2.14 changes Decimal JSON-schema output; frontend/openapi.json is generated on <2.14.
+    "pydantic>=2.7,<2.14",
     "pydantic-settings>=2.3,<3",
-    "sqlalchemy[asyncio]>=2.0.30,<3",
+    # 2.1 deprecates noload(), which the backtest API uses; warnings are errors in tests.
+    "sqlalchemy[asyncio]>=2.0.30,<2.1",
     "alembic>=1.13,<2",
     "asyncpg>=0.29,<1",
     "async-timeout>=4,<6",

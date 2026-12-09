@@ -1,0 +1,284 @@
+{
+  "symbol": "INFY",
+  "windows": [
+    {
+      "experiment": "wfinf20261112",
+      "test_day": "2026-11-12",
+      "status": "FAILED",
+      "error": "ValueError",
+      "selected": null,
+      "net_return": null,
+      "max_drawdown": null,
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 0,
+        "risk-0.50pct": 0
+      },
+      "test_children": {}
+    },
+    {
+      "experiment": "wfinf20261113",
+      "test_day": "2026-11-13",
+      "status": "FAILED",
+      "error": "ValueError",
+      "selected": null,
+      "net_return": null,
+      "max_drawdown": null,
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 0,
+        "risk-0.50pct": 0
+      },
+      "test_children": {}
+    },
+    {
+      "experiment": "wfinf20261116",
+      "test_day": "2026-11-16",
+      "status": "FAILED",
+      "error": "ValueError",
+      "selected": null,
+      "net_return": null,
+      "max_drawdown": null,
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 0,
+        "risk-0.50pct": 0
+      },
+      "test_children": {}
+    },
+    {
+      "experiment": "wfinf20261117",
+      "test_day": "2026-11-17",
+      "status": "FAILED",
+      "error": "ValueError",
+      "selected": null,
+      "net_return": null,
+      "max_drawdown": null,
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 0,
+        "risk-0.50pct": 0
+      },
+      "test_children": {}
+    },
+    {
+      "experiment": "wfinf20261118",
+      "test_day": "2026-11-18",
+      "status": "FAILED",
+      "error": "ValueError",
+      "selected": null,
+      "net_return": null,
+      "max_drawdown": null,
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 0,
+        "risk-0.50pct": 0
+      },
+      "test_children": {}
+    },
+    {
+      "experiment": "wfinf20261119",
+      "test_day": "2026-11-19",
+      "status": "FAILED",
+      "error": "ValueError",
+      "selected": null,
+      "net_return": null,
+      "max_drawdown": null,
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 0,
+        "risk-0.50pct": 0
+      },
+      "test_children": {}
+    },
+    {
+      "experiment": "wfinf20261120",
+      "test_day": "2026-11-20",
+      "status": "FAILED",
+      "error": "ValueError",
+      "selected": null,
+      "net_return": null,
+      "max_drawdown": null,
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 0,
+        "risk-0.50pct": 0
+      },
+      "test_children": {}
+    },
+    {
+      "experiment": "wfinf20261123",
+      "test_day": "2026-11-23",
+      "status": "COMPLETED",
+      "error": null,
+      "selected": "risk-0.25pct",
+      "net_return": "-0.002841",
+      "max_drawdown": "0.002841",
+      "trades": [
+        "-1438.67",
+        "-1402.04"
+      ],
+      "training_trades": {
+        "risk-0.25pct": 3,
+        "risk-0.50pct": 3
+      },
+      "test_children": {
+        "teinf20261123a": "COMPLETED"
+      }
+    },
+    {
+      "experiment": "wfinf20261125",
+      "test_day": "2026-11-25",
+      "status": "COMPLETED",
+      "error": null,
+      "selected": "risk-0.25pct",
+      "net_return": "0.000000",
+      "max_drawdown": "0.000000",
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 2,
+        "risk-0.50pct": 2
+      },
+      "test_children": {
+        "teinf20261125a": "COMPLETED"
+      }
+    },
+    {
+      "experiment": "wfinf20261126",
+      "test_day": "2026-11-26",
+      "status": "FAILED",
+      "error": "ValueError",
+      "selected": null,
+      "net_return": null,
+      "max_drawdown": null,
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 0,
+        "risk-0.50pct": 0
+      },
+      "test_children": {}
+    },
+    {
+      "experiment": "wfinf20261127",
+      "test_day": "2026-11-27",
+      "status": "FAILED",
+      "error": "ValueError",
+      "selected": null,
+      "net_return": null,
+      "max_drawdown": null,
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 0,
+        "risk-0.50pct": 0
+      },
+      "test_children": {}
+    },
+    {
+      "experiment": "wfinf20261130",
+      "test_day": "2026-11-30",
+      "status": "FAILED",
+      "error": "ValueError",
+      "selected": null,
+      "net_return": null,
+      "max_drawdown": null,
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 0,
+        "risk-0.50pct": 0
+      },
+      "test_children": {}
+    },
+    {
+      "experiment": "wfinf20261201",
+      "test_day": "2026-12-01",
+      "status": "FAILED",
+      "error": "ValueError",
+      "selected": null,
+      "net_return": null,
+      "max_drawdown": null,
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 0,
+        "risk-0.50pct": 0
+      },
+      "test_children": {}
+    },
+    {
+      "experiment": "wfinf20261202",
+      "test_day": "2026-12-02",
+      "status": "COMPLETED",
+      "error": null,
+      "selected": "risk-0.25pct",
+      "net_return": "0.000000",
+      "max_drawdown": "0.000000",
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 2,
+        "risk-0.50pct": 2
+      },
+      "test_children": {
+        "teinf20261202a": "COMPLETED"
+      }
+    },
+    {
+      "experiment": "wfinf20261203",
+      "test_day": "2026-12-03",
+      "status": "FAILED",
+      "error": "ValueError",
+      "selected": null,
+      "net_return": null,
+      "max_drawdown": null,
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 0,
+        "risk-0.50pct": 0
+      },
+      "test_children": {}
+    },
+    {
+      "experiment": "wfinf20261204",
+      "test_day": "2026-12-04",
+      "status": "FAILED",
+      "error": "ValueError",
+      "selected": null,
+      "net_return": null,
+      "max_drawdown": null,
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 0,
+        "risk-0.50pct": 0
+      },
+      "test_children": {}
+    },
+    {
+      "experiment": "wfinf20261207",
+      "test_day": "2026-12-07",
+      "status": "FAILED",
+      "error": "ValueError",
+      "selected": null,
+      "net_return": null,
+      "max_drawdown": null,
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 0,
+        "risk-0.50pct": 0
+      },
+      "test_children": {}
+    },
+    {
+      "experiment": "wfinf20261208",
+      "test_day": "2026-12-08",
+      "status": "FAILED",
+      "error": "ValueError",
+      "selected": null,
+      "net_return": null,
+      "max_drawdown": null,
+      "trades": [],
+      "training_trades": {
+        "risk-0.25pct": 0,
+        "risk-0.50pct": 0
+      },
+      "test_children": {}
+    }
+  ]
+}

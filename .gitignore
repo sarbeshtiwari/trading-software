@@ -29,6 +29,7 @@ dist/
 logs/
 *.log
 data/runtime/
+walk-forward-work/
 *.sqlite3
 
 # --- OS ------------------------------------------------------------------
